@@ -699,6 +699,8 @@
       "empty": "Még nincs átirat. Kezdj el felvételt készíteni, és itt gyűlnek az előzményeid!",
       "copyToClipboard": "Átirat másolása a vágólapra",
       "copyError": "Az átirat vágólapra másolása sikertelen.",
+      "postProcessAndCopy": "Utófeldolgozás és eredmény másolása",
+      "postProcessError": "Az utófeldolgozás sikertelen. Ellenőrizd az utófeldolgozási beállításokat.",
       "save": "Átirat mentése",
       "unsave": "Eltávolítás a mentettek közül",
       "delete": "Bejegyzés törlése",
